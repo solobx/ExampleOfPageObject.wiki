@@ -30,3 +30,7 @@ Please refer to the 'Login' class found under the src>test>java>pageobjects pack
         * We also still have the 'failed' test method which sends to the login 'with' username and a bad version of the password, so it should cause a failure page to show up on the webpage
           - It still asserts true since we are checking for a failure message. _(Note: we are NOT checking to see if the success message is NOT present. This is not a good programming practice; though there are ways to do it)_
         * And finally, we do the After method again, which closed the driver and browser.       
+
+One thing to notice is that each test method has hardcoded data. Seems like candidates to be extracted out as variables.
+
+**Please Proceed to Page 3 to see how Inheritance and Extends work**
