@@ -20,4 +20,4 @@ Please refer to the TestLogin class and note:
      - Verifies a 'failure' message is presented
    * Now, after all test are run we do a 'teardown', which quits the driver and closes the browser.
 
-Proceed to page 2 for the lesson on how to use Page Objects from this example
+**Proceed to page 2 for the lesson on how to use Page Objects from this example**
