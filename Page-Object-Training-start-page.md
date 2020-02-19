@@ -9,3 +9,5 @@ This training is made up of 3 parts:
    * Part 2 is a new set/repeat of the code in part 1, but now it uses page objects
    * Part 3 is a new set/repeat of the code in part 2, but now it has uses a Base Page and shows how to inherit 
      from there using 'extends'
+
+**Please proceed to Page 1**
