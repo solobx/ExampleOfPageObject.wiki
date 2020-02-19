@@ -24,3 +24,9 @@ Please refer to the 'Login' class found under the src>test>java>pageobjects pack
         * We have the setup where we: 
           - Set the driver to use the Firefox Driver (Since we may not always want to use Firefox, maybe another thing to extract out to a global setting)
           * We initialize the driver and send that to the Login constructor. **(Remember the constructor will initialize the driver, navigate to the URL, and make sure you are on the right page)**
+        * We still have the 'succeeded' test method which sends to the login 'with' method the username and password
+          - It then checks that the success message was present by using the login method 'successMessagePresent'
+          - This is the actual Verification Point of the test
+        * We also still have the 'failed' test method which sends to the login 'with' username and a bad version of the password, so it should cause a failure page to show up on the webpage
+          - It still asserts true since we are checking for a failure message. _(Note: we are NOT checking to see if the success message is NOT present. This is not a good programming practice; though there are ways to do it)_
+        * And finally, we do the After method again, which closed the driver and browser.       
